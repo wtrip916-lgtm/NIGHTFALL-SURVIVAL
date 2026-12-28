@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>NIGHTFALL | SURVIVAL</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script type="importmap">
+    {
+        "imports": {
+            "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+            "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+        }
+    }
+    </script>
+</head>
+
+<body>
+
+    <div id="mainMenu">
+        <div class="menu-content">
+
+            <p class="studio">NIGHTCODER STUDIOS PRESENTS</p>
+
+            <h1>NIGHTFALL</h1>
+            <h2>SURVIVAL</h2>
+
+            <p class="tagline">
+                THE CITY FORGOT YOU. SOMETHING DIDN'T.
+            </p>
+
+            <button id="startBtn">
+                ENTER THE QUARANTINE ZONE
+            </button>
+
+            <div class="controls">
+                <p>WASD — MOVEMENT</p>
+                <p>MOUSE — CAMERA</p>
+                <p>SHIFT — SPRINT</p>
+                <p>SPACE — JUMP</p>
+                <p>F — FLASHLIGHT</p>
+                <p>ESC — PAUSE</p>
+            </div>
+
+        </div>
+    </div>
+
+    <div id="gameHUD">
+
+        <div class="logo">
+            NIGHTFALL
+            <small>SURVIVAL PROTOCOL // 03</small>
+        </div>
+
+        <div class="objective">
+            PRIMARY OBJECTIVE
+            <span>REACH THE EXTRACTION POINT</span>
+        </div>
+
+        <div class="playerStats">
+
+            <div class="statTitle">
+                HEALTH <span id="healthText">100%</span>
+            </div>
+
+            <div class="bar">
+                <div id="healthBar"></div>
+            </div>
+
+            <div class="statTitle">
+                STAMINA <span id="staminaText">100%</span>
+            </div>
+
+            <div class="bar">
+                <div id="staminaBar"></div>
+            </div>
+
+        </div>
+
+        <div id="crosshair">+</div>
+
+        <div id="message">
+            FIND THE EXTRACTION BEACON
+        </div>
+
+        <div id="notification"></div>
+
+    </div>
+
+    <div id="pauseMenu">
+
+        <h1>PAUSED</h1>
+
+        <button id="resumeBtn">RESUME</button>
+
+        <button onclick="location.reload()">RESTART</button>
+
+    </div>
+
+    <script type="module" src="script.js"></script>
+
+</body>
+</html>
